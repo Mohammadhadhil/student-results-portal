@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Final Examination Results Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <img src="assets/logo.png" alt="Association Logo" class="logo">
+
+        <h1>Student Final Examination Results Portal</h1>
+
+        <h2>Education Enrichment Programme 2026</h2>
+
+        <p>
+            Ath-Tharique Muslim Maha Vidyalaya
+            Past Pupils' Association
+        </p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-card" id="searchSection">
+
+            <div class="section-icon">🎓</div>
+
+            <h2>Check Your Examination Results</h2>
+
+            <p>
+                Enter your Registration Number and PIN
+                to view your individual examination results.
+            </p>
+
+
+        <form id="resultForm">
+
+            <label for="regNo">Student Registration Number</label>
+
+            <input
+                type="text"
+                id="regNo"
+                placeholder="Example: G11/ATH-OBP040"
+                required
+            >
+
+            <button type="submit" id="searchBtn">
+                View My Results
+            </button>
+
+        </form>
+
+        <div id="message" role="alert"></div>
+
+
+            <div id="message" role="alert"></div>
+
+        </section>
+
+        <section id="resultSection" class="result-card" hidden>
+
+            <div class="result-heading">
+                <h2>Examination Result</h2>
+                <p>Education Enrichment Programme 2026</p>
+            </div>
+
+            <div class="student-info">
+                <p><strong>Registration Number:</strong>
+                    <span id="resultRegNo"></span>
+                </p>
+
+                <p><strong>Student Name:</strong>
+                    <span id="resultName"></span>
+                </p>
+            </div>
+
+            <h3>Subject-wise Results</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td id="maths"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Science</td>
+                        <td id="science"></td>
+                    </tr>
+
+                    <tr>
+                        <td>English</td>
+                        <td id="english"></td>
+                    </tr>
+
+                    <tr>
+                        <td>Islam</td>
+                        <td id="islam"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="total-box">
+                <span>Total Marks</span>
+                <strong id="totalMarks"></strong>
+            </div>
+
+            <div class="extra-info">
+                <p><strong>Attendance:</strong>
+                    <span id="attendance"></span>
+                </p>
+
+                <p><strong>Participation Certificate No:</strong>
+                    <span id="certificate"></span>
+                </p>
+            </div>
+
+            <div class="result-actions">
+                <button onclick="window.print()" class="print-btn">
+                    Print / Download PDF
+                </button>
+
+                <button onclick="resetSearch()" class="back-btn">
+                    Search Another Result
+                </button>
+            </div>
+
+            <p class="footer-note">
+                Issued by Ath-Tharique Muslim Maha Vidyalaya
+                Past Pupils' Association.
+            </p>
+
+        </section>
+
+    </main>
+
+
+
+<footer>
+    <p>Education Enrichment Programme 2026</p>
+
+    <div class="developer-credit">
+        <span>
+            Designed & Developed by</span>
+
+        <strong>M.H.M Hadhil</strong>
+
+        <a href="tel:+94767403047" class="developer-phone">
+            ☎ +94 767403047
+        </a>
+    </div>
+
+    <p>
+        © 2026 Ath-Tharique Muslim Maha Vidyalaya
+        Past Pupils' Association
+    </p>
+</footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
